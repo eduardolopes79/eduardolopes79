@@ -34,9 +34,9 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e sou u
 | Etapa | Descrição | Situação |
 |:---:|---|:---:|
 | 🧱 | Estrutura inicial com FastAPI | ✅ |
-| 🔁 | Rotas CRUD (criar, listar, atualizar, remover) | 🔄 |
+| 🔁 | Rotas CRUD (criar, listar, atualizar, remover) | ✅ |
 | 🛡️ | Validação de dados com Pydantic | ✅ |
-| 🗃️ | SQLAlchemy | 🔄 |
+| 🗃️ | SQLAlchemy | ✅ |
 | 🐳 | Containerização com Docker | 📅 |
 | ☁️ | Deploy no Fly.io | 📅 |
 
