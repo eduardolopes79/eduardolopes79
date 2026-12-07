@@ -12,7 +12,7 @@
 
 ## 👨‍💻 &nbsp;Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e sou um desenvolvedor backend. Estou aprendendo **Python** e **FastAPI** criando projetos práticos, e busco minha primeira oportunidade na área.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e desenvolvedor backend em formação. Estou aprendendo **Python** e **FastAPI** criando projetos práticos, e busco minha primeira oportunidade na área.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -22,7 +22,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e sou u
 
 ### [FastAPI — API REST](https://github.com/eduardolopes79/fastapi)
 
-*API construída com **Python**, **FastAPI** e **SQLAlchemy**, para praticar o ciclo completo de um backend: rotas, validação, persistência e deploy.*
+*API construída com **Python**, **FastAPI** e **SQLAlchemy** para praticar o ciclo completo de um backend: rotas, validação, persistência, autenticação e deploy.*
 
 <img src="https://img.shields.io/badge/Python-0d3b33?style=flat-square&logo=python&logoColor=3fd0b8" alt="Python" />
 <img src="https://img.shields.io/badge/FastAPI-0d3b33?style=flat-square&logo=fastapi&logoColor=3fd0b8" alt="FastAPI" />
@@ -34,11 +34,14 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e sou u
 | Etapa | Descrição | Situação |
 |:---:|---|:---:|
 | 🧱 | Estrutura inicial com FastAPI | ✅ |
-| 🔁 | Rotas CRUD (criar, listar, atualizar, remover) | ✅ |
-| 🛡️ | Validação de dados com Pydantic | ✅ |
-| 🗃️ | SQLAlchemy | ✅ |
+| 🔁 | Rotas CRUD de usuários | ✅ |
+| 🗃️ | Banco de dados com SQLAlchemy | ✅ |
+| 🔐 | Autenticação com login e token | ✅ |
+| ✅ | Gerenciamento de tarefas | 🔜 |
 | 🐳 | Containerização com Docker | 📅 |
 | ☁️ | Deploy no Fly.io | 📅 |
+
+<sub>✅ concluído &nbsp;·&nbsp; 🔜 próximo passo &nbsp;·&nbsp; 📅 planejado</sub>
 
 </div>
 
@@ -48,17 +51,40 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e sou u
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git,github,html,css&theme=dark" alt="Python, FastAPI, PostgreSQL, Docker, Git, GitHub, HTML e CSS" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,postgres,docker,git,github,html,css&theme=dark" alt="Python, FastAPI, SQLite, PostgreSQL, Docker, Git, GitHub, HTML e CSS" />
 
 <br><br>
 
-| Categoria | Tecnologias |
-|:---:|:---|
-| **Backend** | Python · FastAPI |
-| **Banco de dados** | PostgreSQL · SQLAlchemy |
-| **Front-end (básico)** | HTML · CSS |
-| **Ferramentas** | Git · GitHub |
-| **Aprendendo agora** | Docker · Fly.io |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center" width="30%">Categoria</th>
+      <th align="center" width="70%">Tecnologias</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>Backend</b></td>
+      <td align="center">Python · FastAPI</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Banco de dados</b></td>
+      <td align="center">SQLAlchemy · SQLite · PostgreSQL</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Front-end (básico)</b></td>
+      <td align="center">HTML · CSS</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Ferramentas</b></td>
+      <td align="center">Git · GitHub</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Aprendendo agora</b></td>
+      <td align="center">PostgreSQL · Docker · Fly.io</td>
+    </tr>
+  </tbody>
+</table>
 
 </div>
 
