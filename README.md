@@ -37,9 +37,8 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e desen
 | 🔁 | Rotas CRUD de usuários | ✅ |
 | 🗃️ | Banco de dados com SQLAlchemy | ✅ |
 | 🔐 | Autenticação com login e token | ✅ |
-| ✅ | Gerenciamento de tarefas | 🔜 |
-| 🐳 | Containerização com Docker | 📅 |
-| ☁️ | Deploy no Fly.io | 📅 |
+| ✅ | Gerenciamento de tarefas | ✅ |
+| 🐳 | Containerização com Docker | ✅ |
 
 <sub>✅ concluído &nbsp;·&nbsp; 🔜 próximo passo &nbsp;·&nbsp; 📅 planejado</sub>
 
@@ -51,7 +50,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e desen
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,postgres,docker,git,github,html,css&theme=dark" alt="Python, FastAPI, SQLite, PostgreSQL, Docker, Git, GitHub, HTML e CSS" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,git,github,html,css&theme=dark" alt="Python, FastAPI, SQLite, PostgreSQL, Docker, Git, GitHub, HTML e CSS" />
 
 <br><br>
 
@@ -77,11 +76,11 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UNINASSAU e desen
     </tr>
     <tr>
       <td align="center"><b>Ferramentas</b></td>
-      <td align="center">Git · GitHub</td>
+      <td align="center">Git · GitHub · Docker</td>
     </tr>
     <tr>
       <td align="center"><b>Aprendendo agora</b></td>
-      <td align="center">PostgreSQL · Docker · Fly.io</td>
+      <td align="center">Praticando FastAPI</td>
     </tr>
   </tbody>
 </table>
